@@ -1,6 +1,12 @@
 # A complete ecosystem of tools, with the EO4GEO BoK in the center.
 
-The [EO4GEO ecosystem of tools](http://www.eo4geo.eu/tools/) is a set of innovative collaborative tools which can be used independently or combined, depending on the user’s profile and needs. The tools are all based on the EO4GEO Body of Knowledge, which is made available through an API of the EO4GEO platform. All tools created are Licenced under the copyleft Licence GNU GPLv3
+The [EO4GEO ecosystem of tools](http://www.eo4geo.eu/tools/) is a set of innovative collaborative tools which can be used independently or combined, depending on the user’s profile and needs. The tools are all based on the EO4GEO Body of Knowledge, which is made available through an API of the [EO4GEO Platform](http://www.eo4geo.eu/tools/eo4geo-bok-platform/). All tools created are Licenced under the copyleft Licence GNU GPLv3
+
+## [BoK Visualization and Search](http://www.eo4geo.eu/tools/bok-visualization-and-search/)
+
+[Github](https://github.com/GeoTecINIT/EO4GEO-BVS)
+
+Part of the BoK Platform. Tool to graphically and textually visualise, explore and navigate the BoK. It supports permalinks, versioning and advanced searching.
 
 ## [Occupational Profile Tool](http://www.eo4geo.eu/tools/occupational-profile-tool/)
 
@@ -22,11 +28,7 @@ The Job Offer Tool allows to create job and training offers in the field of EO/G
 The Curriculum Design Tool allows to create, edit and find EO & GI Curriculum using latest concepts from the EO4GEO Body of Knowledge.
 
 
-## [BoK Visualization and Search](http://www.eo4geo.eu/tools/bok-visualization-and-search/)
 
-[Github](https://github.com/GeoTecINIT/EO4GEO-BVS)
-
-Tool to graphically and textually visualise, explore and navigate the BoK. It supports permalinks, versioning and advanced searching.
  
 ## [BoK Annotation Tool](http://www.eo4geo.eu/tools/bok-annotation-tool/)
 
